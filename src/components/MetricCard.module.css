@@ -1,0 +1,32 @@
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.value {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.blue  .value { color: var(--accent); }
+.green .value { color: var(--green); }
+.amber .value { color: var(--amber); }
+
+.blue  { border-color: rgba(56, 189, 248, 0.2); background: var(--accent-dim); }
+.green { border-color: rgba(52, 211, 153, 0.2); background: var(--green-dim); }
+.amber { border-color: rgba(251, 191, 36, 0.2); background: var(--amber-dim); }
